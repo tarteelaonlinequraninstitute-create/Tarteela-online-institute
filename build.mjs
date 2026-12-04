@@ -301,8 +301,8 @@ ${testimonials.length ? `<section class="alt"><div class="wrap"><div class="sec-
 
 ${finalCta(site.default_wa_message)}`;
   emit('/', layout({
-    title: 'Online Quran Classes with Qualified Teachers | Tarteela',
-    desc: 'Learn the Quran online with one-to-one live classes for kids and adults. Noorani Qaida, Tajweed, Hifz and more at flexible times. Book your trial class today.',
+    title: 'Online Quran Academy | Live One-to-One Quran Classes',
+    desc: 'Online Quran academy and Islamic institute: one-to-one live classes for kids and adults in Noorani Qaida, Tajweed, Hifz and Islamic studies. Book a trial enquiry.',
     path: '/', body,
     schema: [{ '@type': 'ItemList', name: 'Courses', itemListElement: courses.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`/courses/${c.slug}/`), name: c.title })) }],
   }), { pri: 1.0, freq: 'weekly' });
